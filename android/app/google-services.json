@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1376453733",
+    "project_id": "w4-sirichai",
+    "storage_bucket": "w4-sirichai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1376453733:android:f60e6891d0afaaedf6b28c",
+        "android_client_info": {
+          "package_name": "com.example.w4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5B7X4W4bGkviqCq9Zpljy_NKBBmd5Kyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
